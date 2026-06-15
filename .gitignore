@@ -1,0 +1,9 @@
+# Obsidian (端末ローカルの状態は同期しない)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
